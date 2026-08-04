@@ -20,7 +20,6 @@ Retail businesses generate large amounts of customer transaction data every day.
 
 - **Python**
   - Pandas
-  - NumPy
 - **PostgreSQL**
 - **SQL**
 - **Power BI**
@@ -253,9 +252,3 @@ Through this project, I gained practical experience in:
 **Tejaswini Kotharu**
 
 B.Tech – Computer Science Engineering(DS)
-
----
-
-## License
-
-This project is developed for educational and portfolio purposes.
